@@ -15,17 +15,18 @@
 <meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f5f2ec'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%234f6285'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="/site.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
 
 <header class="site-head">
   <div class="wrap head-inner">
-    <a class="brand" href="/">3310zx<span class="brand-dot">·</span><span class="brand-sub">个人站</span></a>
+    <a class="brand" href="./">3310zx<span class="brand-dot">·</span><span class="brand-sub">个人站</span></a>
     <nav class="site-nav" aria-label="站点导航">
-      <a href="/" aria-current="page">首页</a>
-      <a href="/about.html">关于</a>
+      <a href="./" aria-current="page">首页</a>
+      <a href="poems/">诗词</a>
+      <a href="about.html">关于</a>
     </nav>
   </div>
 </header>
@@ -88,9 +89,15 @@
     </ul>
   </section>
 
-  <!-- 结构位置预留：博客 / 诗词（当前不生成列表页，也不写占位文案）
-       有真实文章或诗词素材后，再新增 blog/index.html 与 poems/index.html，
-       直接复用下方 .section + .post-list / .post-item（及 .poem）结构：
+  <section class="wrap section" aria-labelledby="poems-entry-title">
+    <h2 id="poems-entry-title" class="section-title">诗词</h2>
+    <ul class="post-list">
+      <li class="post-item"><a href="poems/"><span class="post-title">诗词合集 · 24 首（逐首附注解）</span></a></li>
+    </ul>
+  </section>
+
+  <!-- 结构位置预留：博客（当前不生成列表页，也不写占位文案）
+       有真实文章素材后，再新增 blog/index.html，直接复用 .section + .post-list / .post-item：
        <section class="wrap section"><h2 class="section-title">文章</h2>
          <ul class="post-list"><li class="post-item"><a href="/blog/...">
            <span class="post-date">YYYY-MM-DD</span><span class="post-title">标题</span></a></li></ul>
@@ -101,11 +108,11 @@
 
 <footer class="site-foot">
   <div class="wrap foot-inner">
-    <p>© <span id="year">2026</span> 3310zx · <a href="/about.html">关于本站</a></p>
+    <p>© <span id="year">2026</span> 3310zx · <a href="about.html">关于本站</a></p>
     <span class="seal" aria-hidden="true">三三一〇</span>
   </div>
 </footer>
 
-<script src="/site.js" defer></script>
+<script src="site.js" defer></script>
 </body>
 </html>
