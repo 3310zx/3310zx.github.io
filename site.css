@@ -67,6 +67,8 @@ body{
 
 a{color:var(--accent);text-decoration:none;}
 a:hover{text-decoration:underline;}
+/* 正文/页脚行内链接不只靠颜色区分（无障碍） */
+.site-foot p a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px;}
 
 :focus-visible{
   outline:2px solid var(--accent);
