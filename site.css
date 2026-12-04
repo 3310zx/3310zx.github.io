@@ -358,3 +358,21 @@ a:hover{text-decoration:underline;}
     box-shadow:none;
   }
 }
+
+/* ===== 诗词页 /poems/ ===== */
+.poem-block{margin:0 0 44px;scroll-margin-top:84px;}
+.poem-block:last-child{margin-bottom:0;}
+.poem-title{margin:0 0 14px;font-size:17px;font-weight:650;line-height:1.4;color:var(--ink);}
+.poem-block .poem{margin:0 0 14px;padding-left:16px;border-left:2px solid var(--line);color:var(--ink-soft);white-space:pre-line;line-height:1.95;font-size:15.5px;}
+.poem-note{border-top:1px solid var(--line);padding-top:12px;font-size:var(--text-sm);line-height:1.9;color:var(--ink-soft);}
+.poem-note summary{cursor:pointer;font-size:var(--text-xs);font-weight:600;letter-spacing:.1em;color:var(--ink-faint);list-style:none;}
+.poem-note summary::-webkit-details-marker{display:none;}
+.poem-note summary::after{content:" \25BE";}
+.poem-note[open] summary::after{content:" \25B4";}
+.poem-note summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px;}
+.note-body{margin-top:10px;}
+.note-body p{margin:0 0 10px;}
+.note-body p:last-child{margin-bottom:0;}
+@media (max-width:520px){
+  .poem-block .poem{font-size:15px;line-height:1.9;}
+}
