@@ -12,10 +12,10 @@
 <meta property="og:description" content="MBTI 认知功能测试、高需求朋友测试、国家测试与玄学小工具的统一入口。">
 <meta property="og:url" content="https://3310zx.github.io/">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#f5f2ec" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#171614" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f5f2ec'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%234f6285'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="site.css">
+<meta name="theme-color" content="#3f51b5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%233f51b5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css?v=md1r4">
 <meta property="og:image" content="https://3310zx.github.io/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -37,10 +37,15 @@
 
 <main id="main">
   <section class="hero wrap">
+    <p class="hero-eyebrow">独立开发 · 纯静态页面</p>
     <h1>几个自己做的小测试与小工具</h1>
     <p class="lede">
       这里是我陆续做的一些网页小东西，都是纯前端页面：打开就能用，不用注册，不收费。
       每个项目的数据处理方式在下方卡片里单独写明，方便你在开始前就知道自己的输入去了哪里。
+    </p>
+    <p class="hero-actions">
+      <a class="btn btn-raised" href="#works-title">看看有哪些<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+      <a class="btn btn-flat" href="poems/">读诗词</a>
     </p>
   </section>
 
@@ -49,41 +54,69 @@
     <div class="card-grid">
 
       <a class="card" href="/mbti-test/">
-        <span class="card-kicker">人格 · 测试</span>
-        <h3>MBTI 认知功能测试</h3>
-        <p>基于认知功能栈（Ni/Ne/Si/Se/Ti/Te/Fi/Fe）的 32 题程度评分测试，出 16 型结果，附类型解析与代表人物。无需注册，即时出结果。</p>
-        <span class="card-meta">32 题 · 即时出结果</span>
-        <span class="card-go">进入</span>
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          <span class="card-label">人格 · 测试</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">MBTI 认知功能测试</h3>
+          <p class="card-text">基于认知功能栈（Ni/Ne/Si/Se/Ti/Te/Fi/Fe）的 32 题程度评分测试，出 16 型结果，附类型解析与代表人物。无需注册，即时出结果。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">32 题 · 即时出结果</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
       </a>
 
       <a class="card" href="/mbti-test/high-need-test/">
-        <span class="card-kicker">自我觉察 · 测试</span>
-        <h3>你是高需求朋友吗</h3>
-        <p>两阶段共 50 道题：先筛查你在友谊中的高需求倾向，再细分你更接近哪种类型。结果仅供参考，不构成心理诊断。</p>
-        <span class="card-meta">50 题 · 两阶段</span>
-        <span class="card-go">进入</span>
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <span class="card-label">自我觉察 · 测试</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">你是高需求朋友吗</h3>
+          <p class="card-text">两阶段共 50 道题：先筛查你在友谊中的高需求倾向，再细分你更接近哪种类型。结果仅供参考，不构成心理诊断。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">50 题 · 两阶段</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
       </a>
 
       <a class="card" href="/mbti-test/country/">
-        <span class="card-kicker">生活地理 · 测试</span>
-        <h3>最适合生活的国家</h3>
-        <p>18 道题、6 个维度，从 55 个国家与地区的世界银行公开数据里，算出与你生活方式最契合的前 3 个国家。</p>
-        <span class="card-meta">18 题 · 55 国公开数据</span>
-        <span class="card-go">进入</span>
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.63 3.37 1.91 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.63-3.37-1.9-4.33-3.56zm2.95-8H5.08c.96-1.66 2.49-2.93 4.33-3.56C8.81 5.55 8.35 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.16-1.32-.16-2 0-.68.07-1.35.16-2h4.68c.09.65.16 1.32.16 2 0 .68-.07 1.34-.16 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.96 1.65-2.49 2.93-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+          <span class="card-label">生活地理 · 测试</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">最适合生活的国家</h3>
+          <p class="card-text">18 道题、6 个维度，从 55 个国家与地区的世界银行公开数据里，算出与你生活方式最契合的前 3 个国家。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">18 题 · 55 国公开数据</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
       </a>
 
       <a class="card" href="/xuanxue-toolkit/">
-        <span class="card-kicker">工具 · 玄学</span>
-        <h3>玄学小工具包</h3>
-        <p>八字四柱排盘支持真太阳时、晚子时双流派与历史夏令时扣减；另含六型掌型图鉴自选。全部计算在本地浏览器完成，不上传任何数据。</p>
-        <span class="card-meta">本地计算 · 不上传数据</span>
-        <span class="card-go">进入</span>
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
+          <span class="card-label">工具 · 玄学</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">玄学小工具包</h3>
+          <p class="card-text">八字四柱排盘支持真太阳时、晚子时双流派与历史夏令时扣减；另含六型掌型图鉴自选。全部计算在本地浏览器完成，不上传任何数据。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">本地计算 · 不上传数据</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
       </a>
 
     </div>
   </section>
 
-  <section class="wrap section about-strip" aria-labelledby="data-title">
+  <section class="wrap section" aria-labelledby="data-title">
     <h2 id="data-title" class="section-title">关于数据</h2>
     <ul class="plain-list">
       <li>四个项目都是静态页面，测试答案与排盘输入在浏览器内计算，不提交到服务器。</li>
@@ -96,7 +129,16 @@
   <section class="wrap section" aria-labelledby="poems-entry-title">
     <h2 id="poems-entry-title" class="section-title">诗词</h2>
     <ul class="post-list">
-      <li class="post-item"><a href="poems/"><span class="post-title">诗词合集 · 24 首（逐首附注解）</span></a></li>
+      <li class="post-item">
+        <a href="poems/">
+          <span class="post-thumb" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg></span>
+          <span class="post-text">
+            <span class="post-title">诗词合集</span>
+            <span class="post-sub">24 首 · 逐首附注解</span>
+          </span>
+          <span class="post-chev" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </a>
+      </li>
     </ul>
   </section>
 
@@ -105,18 +147,20 @@
        <section class="wrap section"><h2 class="section-title">文章</h2>
          <ul class="post-list"><li class="post-item"><a href="/blog/...">
            <span class="post-date">YYYY-MM-DD</span><span class="post-title">标题</span></a></li></ul>
-       </section>
-       CSS 已备好 .post-list / .post-item / .post-date / .post-title / .poem 五组样式。 -->
+       </section> -->
 
 </main>
 
 <footer class="site-foot">
   <div class="wrap foot-inner">
     <p>© <span id="year">2026</span> 3310zx · <a href="about.html">关于本站</a></p>
-    <span class="seal" aria-hidden="true">三三一〇</span>
   </div>
 </footer>
 
-<script src="site.js" defer></script>
+<button class="fab" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+</button>
+
+<script src="site.js?v=md1r4" defer></script>
 </body>
 </html>
