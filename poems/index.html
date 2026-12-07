@@ -16,6 +16,31 @@
 <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%233f51b5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../site.css?v=md1r4">
+<meta name="google-adsense-account" content="ca-pub-8250844529483545">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8250844529483545" crossorigin="anonymous"></script>
+<style>
+  /* AdSense 广告位：沿用 MD1 纸卡（2px 圆角 / 2dp 阴影 / 语义变量），只作用于本页 */
+  .ad-slot{
+    margin:24px 0;
+    padding:12px 16px 14px;
+    background:var(--surface);
+    border-radius:var(--radius);
+    box-shadow:var(--e1);
+  }
+  .ad-slot .ad-label{
+    margin:0 0 8px;
+    font-size:var(--text-xs);
+    letter-spacing:.08em;
+    color:var(--text-faint);
+  }
+  .ad-slot .ad-frame{min-height:100px;overflow:hidden;}
+  .ad-slot ins.adsbygoogle{display:block;width:100%;min-height:100px;}
+  /* 未填充（无匹配广告 / 被插件拦截）时收起整块，避免留白 */
+  .ad-slot:has(ins[data-ad-status="unfilled"]){display:none;}
+  @media (max-width:520px){
+    .ad-slot{margin:16px 0;padding:10px 12px 12px;}
+  }
+</style>
 <meta property="og:image" content="https://3310zx.github.io/og-cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -83,7 +108,14 @@
     <div class="poems-main">
       <h2 id="poems-title" class="section-title">正文</h2>
 
-    <h2 id="poems-title" class="section-title">正文</h2>
+      <!-- 广告位 1：正文起始处（诗目之前，不打断任何一首诗的原文与注解） -->
+      <aside class="ad-slot" aria-label="广告">
+        <p class="ad-label">广告</p>
+        <div class="ad-frame">
+          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8250844529483545" data-ad-slot="5966315493" data-ad-format="auto" data-full-width-responsive="false"></ins>
+          <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+        </div>
+      </aside>
 
       <section class="poem-block" id="xia-die-fei">
         <h2 class="poem-title">暇蝶飞</h2>
@@ -519,6 +551,15 @@
           </div>
         </details>
       </section>
+
+      <!-- 广告位 2：正文结尾（最后一首诗之后、页脚之前，不插入任何两首之间） -->
+      <aside class="ad-slot" aria-label="广告">
+        <p class="ad-label">广告</p>
+        <div class="ad-frame">
+          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8250844529483545" data-ad-slot="7345251820" data-ad-format="auto" data-full-width-responsive="false"></ins>
+          <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
+        </div>
+      </aside>
     </div>
 
   </div>
