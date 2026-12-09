@@ -1,5 +1,11 @@
 User-agent: *
 Allow: /
 
-# 主站根域 sitemap：仅描述本站自身页面
+# 主站根域 sitemap：描述本站自身页面
 Sitemap: https://3310zx.github.io/sitemap.xml
+
+# 子站 sitemap：Google 只把根域 /robots.txt 当作站点级 robots 读取，
+# /mbti-test/robots.txt 与 /xuanxue-toolkit/robots.txt 不会被识别，
+# 子站若不在此声明则无法被自动发现（MBTI 422 条 + 玄学站页面）。
+Sitemap: https://3310zx.github.io/mbti-test/sitemap-index.xml
+Sitemap: https://3310zx.github.io/xuanxue-toolkit/sitemap.xml
