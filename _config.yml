@@ -1,0 +1,4 @@
+# GitHub Pages（Jekyll）构建配置
+# 默认排除以点开头的目录，/.well-known/apple-app-site-association 需显式放行
+include:
+  - ".well-known"
