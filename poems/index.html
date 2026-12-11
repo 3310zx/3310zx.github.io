@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>诗词合集 · 24 首古体诗与短章，逐首附注解 · 3310zx 个人站</title>
-<meta name="description" content="3310zx 的诗词与短章合集，共 24 首，每首附逐首注解：题解、句意疏解、用典说明与尚可存疑之处。原文一律照录，不补题、不续写、不改字句，注解中会明确标出可以存疑的地方。">
+<title>诗词年选 · 按年归档的古体诗与短章索引 · 3310zx 个人站</title>
+<meta name="description" content="3310zx 诗词年选索引：按年份归档全部古体诗与短章，2026 年选收录 24 首，每首附注解。原文照录，不补题、不改字句。">
 <link rel="canonical" href="https://3310zx.github.io/poems/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="3310zx 个人站">
-<meta property="og:title" content="诗词合集 · 24 首古体诗与短章，逐首附注解 · 3310zx 个人站">
-<meta property="og:description" content="3310zx 的诗词与短章合集，共 24 首，每首附逐首注解：题解、句意疏解、用典说明与尚可存疑之处。原文一律照录，不补题、不续写、不改字句，注解中会明确标出可以存疑的地方。">
+<meta property="og:title" content="诗词年选 · 按年归档的古体诗与短章索引 · 3310zx 个人站">
+<meta property="og:description" content="3310zx 诗词年选索引：按年份归档全部古体诗与短章，2026 年选收录 24 首，每首附注解。原文照录，不补题、不改字句。">
 <meta property="og:url" content="https://3310zx.github.io/poems/">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#3f51b5" media="(prefers-color-scheme: light)">
@@ -59,15 +59,33 @@
   "@graph": [
     {
       "@type": "CollectionPage",
+      "@id": "https://3310zx.github.io/poems/#page",
       "url": "https://3310zx.github.io/poems/",
-      "name": "诗词合集",
+      "name": "诗词年选",
+      "description": "3310zx 诗词年选索引，按年份归档古体诗与短章。",
       "inLanguage": "zh-CN",
       "isPartOf": {
-        "@id": "https://3310zx.github.io/#website"
+        "@type": "WebSite",
+        "@id": "https://3310zx.github.io/#website",
+        "name": "3310zx 个人站",
+        "url": "https://3310zx.github.io/"
+      },
+      "hasPart": {
+        "@type": "ItemList",
+        "numberOfItems": 1,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "2026 年选",
+            "url": "https://3310zx.github.io/poems/2026/"
+          }
+        ]
       }
     },
     {
       "@type": "BreadcrumbList",
+      "@id": "https://3310zx.github.io/poems/#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -86,6 +104,28 @@
   ]
 }
 </script>
+<style>
+  /* 年选索引页：年份卡与诗目清单，沿用 MD1 纸卡与语义变量 */
+  .year-block{margin:24px 0 8px;}
+  .year-card{
+    display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+    padding:16px 18px;background:var(--surface);border-radius:var(--radius);
+    box-shadow:var(--e1);text-decoration:none;
+  }
+  .year-card .year-num{font-size:20px;font-weight:600;letter-spacing:.02em;}
+  .year-card .year-meta{font-size:var(--text-sm);color:var(--text-faint);}
+  .year-list{list-style:none;margin:12px 0 0;padding:0;}
+  .year-item{
+    display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+    padding:10px 2px;border-bottom:1px solid var(--divider);
+  }
+  .year-item a{text-decoration:none;font-weight:500;}
+  .year-item .year-first{color:var(--text-faint);font-size:var(--text-sm);}
+  .year-scope{color:var(--text-faint);font-size:var(--text-sm);margin:0 0 16px;}
+  .migrate-note{margin:0 0 24px;padding:12px 16px;border-left:4px solid var(--accent);border-radius:var(--radius);
+    background:rgba(255,64,129,.07);color:var(--text-faint);font-size:var(--text-sm);line-height:1.7;}
+  .migrate-note a{font-weight:500;}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -103,10 +143,14 @@
 
 <main id="main">
   <section class="hero wrap">
-    <p class="hero-eyebrow">24 首 · 逐首附注解</p>
-    <h1>诗词</h1>
-    <p class="lede">自己写的诗词与短章，共 24 首，另附 1 条残句，按写作顺序排列，原文照录，逐首附注解。</p>
+    <p class="hero-eyebrow">按年归档 · 2026 年选已上线</p>
+    <h1>诗词年选</h1>
+    <p class="lede">自己写的诗词与短章按年归档，2026 年选收录 24 首并逐首附注解，原文照录。</p>
   </section>
+
+  <div class="wrap">
+    <p class="migrate-note">原「诗词合集」页的逐首诗与注解已整体迁至 <a href="2026/">2026 年选</a>，阅读顺序与锚点不变；本页现为按年归档的索引。</p>
+  </div>
 
   <div class="wrap poems-layout">
 
@@ -114,40 +158,52 @@
       <details class="toc-fold" open>
         <summary class="toc-summary">
           <span id="toc-title" class="section-title">目录</span>
-          <span class="toc-count">25</span>
+          <span class="toc-count">1</span>
         </summary>
         <ul class="toc-list">
-          <li class="toc-item"><a href="#xia-die-fei">暇蝶飞</a></li>
-          <li class="toc-item"><a href="#xian-tian-jun">闲天君</a></li>
-          <li class="toc-item"><a href="#yuan-wang">远望</a></li>
-          <li class="toc-item"><a href="#ji-jian-fei">极建斐</a></li>
-          <li class="toc-item"><a href="#nian-ping-chang">念平常</a></li>
-          <li class="toc-item"><a href="#kuang-ge">狂歌</a></li>
-          <li class="toc-item"><a href="#gui-xiang-li">归乡里</a></li>
-          <li class="toc-item"><a href="#lin-qing-xi">临清溪</a></li>
-          <li class="toc-item"><a href="#wu-shi-chou">无事愁</a></li>
-          <li class="toc-item"><a href="#little-thought-of-life">Little thought of life</a></li>
-          <li class="toc-item"><a href="#cai-zi-yin">才子吟</a></li>
-          <li class="toc-item"><a href="#wu-hou-guan-tian">午后观天不晴坐家中随笔</a></li>
-          <li class="toc-item"><a href="#yuan-qian-ye">元前夜</a></li>
-          <li class="toc-item"><a href="#he-ge-zhong-qiu">和歌中秋</a></li>
-          <li class="toc-item"><a href="#deng-tian-zi">登天子</a></li>
-          <li class="toc-item"><a href="#hua-yue-ye">花月夜</a></li>
-          <li class="toc-item"><a href="#tian-shang-wu">天上物</a></li>
-          <li class="toc-item"><a href="#lai-guan-kou-bie-ji">来关口别己一首</a></li>
-          <li class="toc-item"><a href="#wei-wo-ge">为我歌</a></li>
-          <li class="toc-item"><a href="#yin-cha-ting-qu">饮茶听曲有感</a></li>
-          <li class="toc-item"><a href="#xiao-mao-mi">小猫咪！</a></li>
-          <li class="toc-item"><a href="#fang-chong-qing">访重庆</a></li>
-          <li class="toc-item"><a href="#hen-tian-gao">恨天高</a></li>
-          <li class="toc-item"><a href="#dong-bei-min-zu-xian">给东北民族线胜利写的</a></li>
-          <li class="toc-item"><a href="#wu-ti-can-ju">待完成</a></li>
+          <li class="toc-item"><a href="2026/">2026 年选</a></li>
         </ul>
       </details>
     </aside>
 
     <div class="poems-main">
-      <h2 id="poems-title" class="section-title">正文</h2>
+      <h2 id="poems-title" class="section-title">年份</h2>
+
+      <div class="year-block">
+        <a class="year-card" href="2026/">
+          <span class="year-num">2026 年选</span>
+          <span class="year-meta">24 首 · 逐首附注解</span>
+        </a>
+        <ul class="year-list">
+          <li class="year-item"><a href="2026/#xia-die-fei">暇蝶飞</a><span class="year-first">暇蝶单只飞</span></li>
+          <li class="year-item"><a href="2026/#xian-tian-jun">闲天君</a><span class="year-first">青丝惜别回南天</span></li>
+          <li class="year-item"><a href="2026/#yuan-wang">远望</a><span class="year-first">残丘埋斜阳</span></li>
+          <li class="year-item"><a href="2026/#ji-jian-fei">极建斐</a><span class="year-first">长天无际</span></li>
+          <li class="year-item"><a href="2026/#nian-ping-chang">念平常</a><span class="year-first">道无常</span></li>
+          <li class="year-item"><a href="2026/#kuang-ge">狂歌</a><span class="year-first">年少多狂志</span></li>
+          <li class="year-item"><a href="2026/#gui-xiang-li">归乡里</a><span class="year-first">还家何处</span></li>
+          <li class="year-item"><a href="2026/#lin-qing-xi">临清溪</a><span class="year-first">坐观小鱼游戏水</span></li>
+          <li class="year-item"><a href="2026/#wu-shi-chou">无事愁</a><span class="year-first">天边彩云兀自流</span></li>
+          <li class="year-item"><a href="2026/#little-thought-of-life">Little thought of life</a><span class="year-first">When a life was taken to the world</span></li>
+          <li class="year-item"><a href="2026/#cai-zi-yin">才子吟</a><span class="year-first">才子佳人何用处</span></li>
+          <li class="year-item"><a href="2026/#wu-hou-guan-tian">午后观天不晴坐家中随笔</a><span class="year-first">云也悠悠</span></li>
+          <li class="year-item"><a href="2026/#yuan-qian-ye">元前夜</a><span class="year-first">试看成吉思汗那年</span></li>
+          <li class="year-item"><a href="2026/#he-ge-zhong-qiu">和歌中秋</a><span class="year-first">夜渐来兮月渐圆</span></li>
+          <li class="year-item"><a href="2026/#deng-tian-zi">登天子</a><span class="year-first">天下太平百姓安</span></li>
+          <li class="year-item"><a href="2026/#hua-yue-ye">花月夜</a><span class="year-first">最是人间别离难</span></li>
+          <li class="year-item"><a href="2026/#tian-shang-wu">天上物</a><span class="year-first">天生尤物不自知</span></li>
+          <li class="year-item"><a href="2026/#lai-guan-kou-bie-ji">来关口别己一首</a><span class="year-first">天边将将晴</span></li>
+          <li class="year-item"><a href="2026/#wei-wo-ge">为我歌</a><span class="year-first">从前家住朱门里</span></li>
+          <li class="year-item"><a href="2026/#yin-cha-ting-qu">饮茶听曲有感</a><span class="year-first">排出零钱几分文</span></li>
+          <li class="year-item"><a href="2026/#xiao-mao-mi">小猫咪！</a><span class="year-first">小小猫咪多神气</span></li>
+          <li class="year-item"><a href="2026/#fang-chong-qing">访重庆</a><span class="year-first">早闻山城蜀道难</span></li>
+          <li class="year-item"><a href="2026/#hen-tian-gao">恨天高</a><span class="year-first">恨天高</span></li>
+          <li class="year-item"><a href="2026/#dong-bei-min-zu-xian">给东北民族线胜利写的</a><span class="year-first">千百先辈铸丰碑</span></li>
+          <li class="year-item"><a href="2026/#wu-ti-can-ju">待完成</a><span class="year-first">总自怜</span></li>
+        </ul>
+      </div>
+
+      <p class="year-scope">年份按「首次公开时间」归档，非创作年份；后续年份在此逐年追加。</p>
 
       <!-- 广告位 1：正文起始处（诗目之前，不打断任何一首诗的原文与注解） -->
       <aside class="ad-slot" aria-label="广告">
@@ -158,449 +214,6 @@
         </div>
       </aside>
 
-      <section class="poem-block" id="xia-die-fei">
-        <h2 class="poem-title">暇蝶飞</h2>
-        <div class="poem">
-            暇蝶单只飞
-            迷离花丛间
-            昏昏忽终日
-            迷花忽已明
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题中“暇”可读作闲缓，也可读作“遐”（远），两义都能通；本页不代择，只按字面“一只闲蝶”来读。</p>
-          <p>四句写一只蝶在花丛间失了方向。“迷离”与“昏昏”叠用，把一段本可很短的时间拖得模糊，末句“迷花忽已明”是整首的转折：不是找回了路，而是迷到尽处忽然自明。</p>
-          <p>若当自况看，迷与明之间其实没有过渡，只有一句“忽”——这是这首诗最要紧的地方。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="xian-tian-jun">
-        <h2 class="poem-title">闲天君</h2>
-        <div class="poem">
-            青丝惜别回南天，
-            白发空守落日漠。
-            何不待我返鹏城，
-            闲坐饮茶论诗文。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>“闲天君”像自号，也像把自己放在一个闲坐看天气的位置上。</p>
-          <p>前两句以“青丝”“白发”对举，“惜别”与“空守”是同一段时间的两端；“回南天”是岭南春日返潮的天气，“落日漠”把守候放在一片空旷里。后两句转出邀约，“返鹏城”（鹏城即深圳）落回具体地名，“闲坐饮茶论诗文”一句把前面的伤别收平成一件可以等待的日常。</p>
-          <p>写作地与对方所在，文本没有明说，此处只按字面理解，不作推定。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="yuan-wang">
-        <h2 class="poem-title">远望</h2>
-        <div class="poem">
-            残丘埋斜阳，
-            蜉蝣入火旺。
-            老马念古道，
-            不知冢何处。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>四句都在写消失：残丘把斜阳埋下去，蜉蝣扑向最亮的地方，两者一沉一升，都是短命或迟暮的景象。</p>
-          <p>“老马念古道”用了老马识途的旧意，却接一句“不知冢何处”——识得旧路，却找不到自己的归处。这一转把前三句的景全收进最后一句的问里。</p>
-          <p>落笔极简，二十字，没有一句抒情。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="ji-jian-fei">
-        <h2 class="poem-title">极建斐</h2>
-        <div class="poem">
-            长天无际，原野空旷，时有群雁南飞。
-            秋萧瑟，夏炎炎，是陇地心气。
-            常念无常，忧愁生畔，可怜游子离乡。
-            到明日，问天明，驾云奔腾归去。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题名“极建斐”不易解，或为自拟题，可能取字面之意，也可能含人名、地名的线索。原文照录，本页不作推定。</p>
-          <p>前三句写陇地景象：长天、原野、雁南飞；接着“秋萧瑟，夏炎炎”把寒暑两端并置，用一地的天气概括一地的性情（“心气”）。</p>
-          <p>后半转入游子。“常念无常”是这首诗的骨头；“忧愁生畔”把愁写成一个长在水边的东西，有根有岸。收在“驾云奔腾归去”，是从低处忽然拔起的一句，与前文的萧瑟形成落差。</p>
-          <p>句式以三、四字为主，长短间行，近词调而非律绝。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="nian-ping-chang">
-        <h2 class="poem-title">念平常</h2>
-        <div class="poem">
-            道无常，道无常，人生何时是平常。
-            少年高歌黄金台，青年游离山川间，老年独埋孤冢中，于是道无常。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>“道无常”起手连叠两次，第三次化作一句问话：“人生何时是平常”。</p>
-          <p>中间三行把一生排开：少年高歌黄金台（用燕昭王筑台招贤的旧典，是意气最盛处），青年游离山川，老年独埋孤冢，越走越窄，越走越静。</p>
-          <p>末句“于是道无常”不再发问，像是自己回答了自己。复沓在这里不是修辞装饰，是把同一条道理从疑问推成结论。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="kuang-ge">
-        <h2 class="poem-title">狂歌</h2>
-        <div class="poem">
-            年少多狂志，敢言上京城。
-            中学复更躁，欲言登朝堂。
-            中第后如何，悲苦言不尽。
-            早知是如此，不如还家乡。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>前四句一路往上：狂志、上京城、登朝堂，“敢言”“欲言”都带着少年气，节奏也快。</p>
-          <p>第五句“中第后如何”忽然停住，问句之后是“悲苦言不尽”；所谓中第之后如何，诗里没有作答，只用“言不尽”三个字带过。结句“不如还家乡”把整首的高调收成一个退步。</p>
-          <p>“中第”借科举语汇写落差，不必当史实看。全篇的力气在“早知是如此”这一句的悔。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="gui-xiang-li">
-        <h2 class="poem-title">归乡里</h2>
-        <div class="poem">
-            还家何处，归乡何故，只是无去处。
-            空把余年负流水，莫如田边树。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>三个短句连问——何处、何故、只是无去处，问到第三句已经没有问的必要，“只是”二字把前两问都作废了。</p>
-          <p>“空把余年负流水”是自责，把剩下的年月记在自己的账上。</p>
-          <p>“莫如田边树”把自己降到一个更低的位置：树不必归，因为它从未离开。全诗只此一句比喻，却把“无去处”落在了一个看得见的地方。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="lin-qing-xi">
-        <h2 class="poem-title">临清溪</h2>
-        <div class="poem">
-            坐观小鱼游戏水，皆若空有无所依。
-            叹人不知池鱼乐，鱼脑中空无所忧。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>前两句看鱼：“皆若空有无所依”写的是水中鱼影的空——鱼明明在水里，看上去却像什么也没有凭靠。这是一个很准的观察。</p>
-          <p>后两句反用“子非鱼，安知鱼之乐”的旧辩：不是人不懂鱼的乐，而是鱼“脑中空”，所以无忧。</p>
-          <p>全篇的羡慕多于辩驳。人之所以不知鱼乐，恰因为人脑中不空。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="wu-shi-chou">
-        <h2 class="poem-title">无事愁</h2>
-        <div class="poem">
-            天边彩云兀自流，云下人儿莫名愁。
-            本无风雨亦无病，不知何故只是愁。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>四句都在否定：云是“兀自”流的，与人无关；愁是“莫名”的，说不出来处；“本无风雨亦无病”，把能想到的原因都排除掉了。</p>
-          <p>剩下的一句“不知何故只是愁”就是落点：愁既然找不到原因，也就无从排解。</p>
-          <p>语气极平，劲全在“只是”两个字的重复上——不是有什么愁，只是愁。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="little-thought-of-life">
-        <h2 class="poem-title">Little thought of life</h2>
-        <div class="poem">
-            When a life was taken to the world
-            thee is free
-            not belong to whom
-            but belong to thee
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>全篇四行，以 thee（你）直接称呼生命：生命一旦被带到世上，便是自由的，不属于任何人，只属于它自己。</p>
-          <p>第二行 “thee is free” 与第四行 “belong to thee” 都保留了写作者自己的语法用法；本页按原文照录，未作改写或修正，以免损伤语气。</p>
-          <p>诗很短，动词却都落在“归属”上，等于把生命当成一个不受占有约束的主体来对待。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="cai-zi-yin">
-        <h2 class="poem-title">才子吟</h2>
-        <div class="poem">
-            才子佳人何用处？新枝春花叹不如。
-            榜眼探花使机杵，状元比工强几许？
-            人生天生无一用，寻寻觅觅衣求食。
-            一日知己便顿悟，从此无悔尽欢畅。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>起句即反问“才子佳人何用处”，接着把新枝春花也压下去，先立一个“才貌无用”的调子。</p>
-          <p>中四句拿科举名次开玩笑：榜眼、探花、状元逐级问上去，问的其实是这些头衔到底强在哪里。“使机杵”三字字面费解（或与“机杼”有关），原文照录，本页不擅改。</p>
-          <p>“人生天生无一用”是自嘲的底，“寻寻觅觅衣求食”又把它落到生计上，虚话由此变成实事。结句忽然翻出“一日知己便顿悟，从此无悔尽欢畅”，全诗由讥转暖，转得干脆。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="wu-hou-guan-tian">
-        <h2 class="poem-title">午后观天不晴坐家中随笔</h2>
-        <div class="poem">
-            云也悠悠，天也空空，饮茶复何求？
-            渐有淅淅，乌云匆匆，不久雨点来。
-            小弟将归，起身开门，上马寻他去。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>三节各三句，句式整齐，读起来像三口气。</p>
-          <p>第一节是天与人：云在动，天是空的，人只需一杯茶，无所求。第二节天气变了，“渐有淅淅，乌云匆匆”，两个叠词把雨前的急促写出来。</p>
-          <p>第三节落在最小的实处：小弟要回来，起身开门，上马去寻。由坐而起，由静到动，全篇的转折就藏在这个起身里。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="yuan-qian-ye">
-        <h2 class="poem-title">元前夜</h2>
-        <div class="poem">
-            试看成吉思汗那年，西征欧陆，南下击金。
-            横扩疆土几千万里，临中都城下，定天下。
-            可惜天不遂人作美，一时疾病，竟然千古。
-            多少同族哀悼纷纷，尸骨难归乡，埋异地。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题中“元前夜”指元朝建立之前，写的是成吉思汗。</p>
-          <p>前半写兵势：西征、南下、临中都，用“横扩疆土几千万里”这样的夸笔写开国气象，语速快，气也粗。</p>
-          <p>后半四句转写死：一场疾病把“定天下”截断，“尸骨难归乡，埋异地”落回最具体的哀。前面越铺张，后面这六个字越重。</p>
-          <p>诗中的时间、地名是诗性处理，与史实（如攻陷金中都、病逝于征西夏途中）并不逐一对应，此处不作考据结论。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="he-ge-zhong-qiu">
-        <h2 class="poem-title">和歌中秋</h2>
-        <div class="poem">
-            夜渐来兮月渐圆，长明灯下无数车。
-            车流奔马归家里，月桂树下待玉兔。
-            天已暗兮净空明，明月流华多照人。
-            行人抬头望明月，远方已传佳讯来。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题中“和歌”当指和诗、和韵，不是日本和歌。</p>
-          <p>前四句把两个时代叠在一处：长明灯下的车流像奔马，都往家去；而月桂树下还等着玉兔。车与兔并置，是这首诗最有意思的一笔——旧的月宫与新的归途同在。</p>
-          <p>“天已暗兮净空明”用楚辞式的“兮”字句转调，把视线从地面抬到月亮；“远方已传佳讯来”让团圆有了回音，收得暖。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="deng-tian-zi">
-        <h2 class="poem-title">登天子</h2>
-        <div class="poem">
-            天下太平百姓安，中华泰山迎天子。
-            十方诸侯皆拜贺，万民燃香呼万岁。
-            龙须冠冕最高堂，金丝玉缕着凤羽。
-            雄鸡一声天下明，从此家国无疾苦。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>六句铺陈，从“天下太平百姓安”起，到诸侯拜贺、万民呼万岁，再写冠冕与凤羽的仪仗，一路向上堆，颜色也一路加浓。</p>
-          <p>“雄鸡一声天下明”化用“雄鸡一唱天下白”，把最盛的一幕放在一声鸡鸣里；紧接着“从此家国无疾苦”，不再铺排，直接落到祝愿。</p>
-          <p>通篇是想象中的盛世图景，末句为祈语，不下断语。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="hua-yue-ye">
-        <h2 class="poem-title">花月夜</h2>
-        <div class="poem">
-            最是人间别离难，少小去，老大还。
-            多少高楼月明中，不闻人，空无人。
-            春江花月夜难续，花落尽，子规啼。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题借《春江花月夜》。“最是人间别离难”直说，紧接“少小去，老大还”，化用“少小离家老大回”，但还的是什么，诗里没有写。</p>
-          <p>中间两句写高楼月明里“不闻人，空无人”，把本该热闹的楼写成空的；三个字的短句连着落，节奏也空。</p>
-          <p>末句“春江花月夜难续”是自陈：这样的题目写不下去，只剩花落与子规啼。以“难续”作结，本身也是一句自评。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="tian-shang-wu">
-        <h2 class="poem-title">天上物</h2>
-        <div class="poem">
-            天生尤物不自知，春日牡丹愧不如。
-            吟诗作乐文采佳，黄金屋里待良缘。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>写一个不自知的女子：美到“不自知”，连春日牡丹都要愧，这一层比直接夸更进。</p>
-          <p>后两句把才与貌并置，收在“黄金屋里待良缘”，用金屋藏娇的旧典，语气是祝，不是叹。</p>
-          <p>全篇为拟想之作，人物不指实。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="lai-guan-kou-bie-ji">
-        <h2 class="poem-title">来关口别己一首</h2>
-        <div class="poem">
-            天边将将晴，客人匆匆离。
-            将往关外去，不知何时归。
-            劝饮一杯茶，此时暑气佳。
-            送客出关去，又留我一人。
-            夜来多少雨，遍地杨柳枝。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题作“别己”，送的是客，别的是自己。</p>
-          <p>“天边将将晴”是天刚放亮，客人已经要走；中间“劝饮一杯茶，此时暑气佳”把送别放进暑天的一杯茶里，是全篇最轻也最实的一句。</p>
-          <p>收在“又留我一人”“夜来多少雨，遍地杨柳枝”：人走了，雨来了，柳枝遍地。折柳送别的旧意在这里落到实景上，不必再用典。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="wei-wo-ge">
-        <h2 class="poem-title">为我歌</h2>
-        <div class="poem">
-            从前家住朱门里，燕参虫草何不足？
-            奈何花落人亡故，一时大厦竟倾覆。
-            惜叹亲人忙碌碌，身后华枝留不住。
-            现今蜗居高楼里，高声恐惊邻家人。
-            痛惜往日多别离，夜夜难平啼啼泣。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>全篇今昔两段。前四句写旧日朱门，“燕参虫草”是院子里最细碎的生机，紧接着“花落人亡故”“大厦竟倾覆”两句把家道的中落写得极快，几乎不留过渡。</p>
-          <p>“惜叹亲人忙碌碌，身后华枝留不住”是追悔，悔的不是失掉的东西，而是当时没留住。</p>
-          <p>后四句落到眼下：蜗居高楼，“高声恐惊邻家人”一句把落魄写成了日常的谨慎——这一句比后面直写的“夜夜难平啼啼泣”更沉。</p>
-          <p>可读作身世自述，也可读作代拟之作，文本不足以判定，本页不作结论。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="yin-cha-ting-qu">
-        <h2 class="poem-title">饮茶听曲有感</h2>
-        <div class="poem">
-            排出零钱几分文，购得茉莉香几许。
-            烧水沏茶待人来，甜饼瓜子可伴饮。
-            不知何处一曲来，好似当年琵琶曲。
-            古曲戚戚欲伤人，不如小辈欢笑声。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>开头极实：几文零钱、一包茉莉，烧水、待客、甜饼瓜子，都有份量，不虚写。</p>
-          <p>曲声“不知何处”地来，“好似当年琵琶曲”把时间一下拉开，前后两段因此接上了。</p>
-          <p>末两句是全篇的转折：“古曲戚戚欲伤人，不如小辈欢笑声”——并不否认旧曲动人，只是选了眼前的笑声。这一选，把怀旧停在了门口。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="xiao-mao-mi">
-        <h2 class="poem-title">小猫咪！</h2>
-        <div class="poem">
-            小小猫咪多神气，三花白肚看不厌。
-            圆圆海参翻滚滚，长长虫虫处处眯。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>四句都是看猫的眼光：三花配白肚，看不够；蜷起来像海参翻滚；拉长了身子，处处眯着。</p>
-          <p>“海参”“虫虫”都是就地取譬的称呼，写的是形，不是物，读时不必落实。</p>
-          <p>戏笔，句法不避口语，标题带一个叹号，语气与内容一致。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="fang-chong-qing">
-        <h2 class="poem-title">访重庆</h2>
-        <div class="poem">
-            早闻山城蜀道难，剑山关后是重庆。
-            青山危楼高千尺，青黄橙红满山花。
-            重重叠叠寻觅觅，恍恍惚惚在身后。
-            长江几度兜圈口，迟迟不愿出山关。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>起句借“蜀道难”，把进重庆写成一次艰难的抵达，先立一个“难”字。</p>
-          <p>“青山危楼高千尺，青黄橙红满山花”两句，一句写垂直的高度，一句写满山的颜色，正是山城特有的层次：楼往上叠，颜色往四面铺。</p>
-          <p>“重重叠叠寻觅觅，恍恍惚惚在身后”写的是方位感——在重庆，走过的路常常又出现在身后。</p>
-          <p>结句把江写得像舍不得走：“几度兜圈口，迟迟不愿出山关”，以水的不愿离作收，比直接写人流连更省力。文本中“剑山关”所指未明，此处按字面读，不作考据。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="hen-tian-gao">
-        <h2 class="poem-title">恨天高</h2>
-        <div class="poem">
-            恨天高，杨柳低，不能留君饮一杯。人间难得是团圆，白鹤匆匆又西去。
-            对孤月，兀自饮，屋房殿瓦琉璃碎。酒肉难咽弃中堂，熄灯卧床不愿明。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>开头三句是怨：天太高、杨柳太低，都留不住人喝一杯。前两句写的是“留不住”的物理距离，第三句才落到事上。</p>
-          <p>“人间难得是团圆”是全篇的实处，紧接“白鹤匆匆又西去”，白鹤常作远行、仙去的意象，这里只取“匆匆”二字。</p>
-          <p>后半转到独处：“对孤月，兀自饮”，“屋房殿瓦琉璃碎”把心绪投到屋瓦上——碎的是瓦，也是心。末两句是两个动作，酒肉弃在中堂、熄灯卧床却“不愿明”，灯灭了，人还醒着。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="dong-bei-min-zu-xian">
-        <h2 class="poem-title">给东北民族线胜利写的</h2>
-        <div class="poem">
-            千百先辈铸丰碑，
-            冬梅落尽春花开
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>题是说明性的长题，语境由作者给出；此处只就文本解读，不涉其他。</p>
-          <p>两句十四字：一句写积累——“千百先辈铸丰碑”，是重的、向下的；一句写交替——“冬梅落尽春花开”，是轻的、向上的。</p>
-          <p>两句之间没有连接词，落差本身即是意思：碑留在那里，花每年重开。</p>
-          </div>
-        </details>
-      </section>
-
-      <section class="poem-block" id="wu-ti-can-ju">
-        <h2 class="poem-title">待完成</h2>
-        <div class="poem">
-            总自怜，无人爱，旁人只道多作怪。
-        </div>
-        <details class="poem-note" open>
-          <summary>注解</summary>
-          <div class="note-body">
-          <p>原文只到这里，未见完整篇，此处题为“待完成”，字句照录，未补题、未续写。</p>
-          <p>三句一转：先自怜，再说无人爱，最后把旁人的评价原话摆出来——“只道多作怪”。</p>
-          <p>力气在“只道”二字上：不是辩解，是把别人怎么看自己记下来。若确为残句，情绪仍是完整的。</p>
-          </div>
-        </details>
-      </section>
-
-      <!-- 广告位 2：正文结尾（最后一首诗之后、页脚之前，不插入任何两首之间） -->
-      <aside class="ad-slot" aria-label="广告">
-        <p class="ad-label">广告</p>
-        <div class="ad-frame">
-          <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-8250844529483545" data-ad-slot="7345251820" data-ad-format="auto" data-full-width-responsive="false"></ins>
-          <script>(adsbygoogle=window.adsbygoogle||[]).push({});</script>
-        </div>
-      </aside>
     </div>
 
   </div>
