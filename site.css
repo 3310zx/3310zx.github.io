@@ -801,3 +801,443 @@ code{
   .poem-block{padding:16px;}
   .poem-block .poem{font-size:17px;line-height:1.75;}
 }
+
+/* ============================================================
+   竖屏诗词导航层（Material Design 1 / Quantum Paper）
+   组成：① 吸顶当前诗名 App Bar（主色 #3f51b5，实体纸片 + 2px 直角 + 6dp 阴影）
+        ② 贴条底的 2px 阅读进度线（Accent 色）
+        ③ 遮罩 + 底部 Bottom Sheet 目录抽屉（单层，不按年份分组）
+   作用域：仅在窄屏（≤560px）启用；宽屏由站点原顶栏与侧栏目录负责，本层不占位。
+   边界：只加浮层，不改诗文、诗题、注解文字、锚点、广告位与页面 DOM 结构。
+   ============================================================ */
+
+/* 宽屏闸门：断点以上整体隐藏，避免与站点 App Bar 叠加 */
+@media (min-width:561px){
+  .md1-sticky-bar,
+  .md1-backdrop,
+  .md1-bottom-sheet{display:none !important;}
+}
+
+/* 本层专用变量：其余颜色/阴影/动效全部复用站点语义变量 */
+:root{
+  --md1-bar-h:48px;
+  --md1-safe-top:env(safe-area-inset-top, 0px);
+  --md1-safe-bottom:env(safe-area-inset-bottom, 0px);
+  --md1-sheet-shadow:0 -6px 20px rgba(0,0,0,.19), 0 -1px 3px rgba(0,0,0,.20);
+}
+/* ---------- ① 吸顶当前诗名条 ---------- */
+.md1-sticky-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background-color: var(--primary);
+  color: #ffffff;
+  box-shadow: var(--e3);
+  padding-top: var(--md1-safe-top);
+  transform: translateY(calc(-100% - 8px));
+  transition: transform var(--dur-standard) var(--curve-standard);
+  will-change: transform;
+}
+.md1-sticky-bar.is-visible {
+  transform: translateY(0);
+}
+
+.md1-sticky-inner {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: var(--md1-bar-h);
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 8px 0 4px;
+  box-sizing: border-box;
+}
+
+/* 返回诗集：44px 触摸目标 */
+.md1-bar-back {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  position: relative;
+  overflow: hidden;
+}
+.md1-bar-back svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+  pointer-events: none;
+}
+.md1-bar-back:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* 当前诗名：单行省略，左侧留一点呼吸 */
+.md1-sticky-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0 4px 0 2px;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.md1-sticky-title .md1-title-index {
+  font-weight: 400;
+  opacity: 0.72;
+  margin-right: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 目录按钮：44px 高，MD1 扁平按钮（无填充底、白色描边态弱化） */
+.md1-toc-trigger {
+  flex: 0 0 auto;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+  -webkit-tap-highlight-color: transparent;
+}
+.md1-toc-trigger:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+/* ---------- ② 阅读进度细线 ---------- */
+.md1-progress-track {
+  position: relative;
+  height: 2px;
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.28);
+  overflow: hidden;
+}
+.md1-progress-fill {
+  width: 0%;
+  height: 100%;
+  background-color: var(--accent);
+  transition: width 80ms linear;
+  will-change: width;
+}
+
+/* ---------- ③ 遮罩 + 底部目录抽屉 ---------- */
+.md1-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.54);
+  opacity: 0;
+  transition: opacity var(--dur-accel) var(--curve-standard);
+  touch-action: none;
+}
+.md1-backdrop.is-open {
+  opacity: 1;
+}
+.md1-backdrop[hidden],
+.md1-bottom-sheet[hidden] {
+  display: none;
+}
+
+.md1-bottom-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+  max-height: 76vh;
+  margin: 0 auto;
+  padding-bottom: var(--md1-safe-bottom);
+  background-color: var(--surface);
+  color: var(--text-primary);
+  /* MD1 直角纸片：抽屉只做 2px 折角，不用 12px 胶囊 */
+  border-top-left-radius: 2px;
+  border-top-right-radius: 2px;
+  box-shadow: var(--md1-sheet-shadow);
+  transform: translateY(100%);
+  transition: transform 250ms var(--curve-standard);
+  will-change: transform;
+  touch-action: none;
+}
+.md1-bottom-sheet.is-open {
+  transform: translateY(0);
+}
+.md1-bottom-sheet.is-dragging {
+  transition: none;
+}
+
+.md1-sheet-top {
+  flex: 0 0 auto;
+  background-color: var(--surface);
+  border-bottom: 1px solid var(--divider);
+  cursor: grab;
+  touch-action: none;
+}
+.md1-sheet-top:active {
+  cursor: grabbing;
+}
+
+/* 拖拽手柄：32×4，视觉提示可下拉关闭 */
+.md1-sheet-handle {
+  width: 32px;
+  height: 4px;
+  margin: 8px auto 4px;
+  border-radius: 2px;
+  background-color: rgba(0, 0, 0, 0.26);
+}
+
+.md1-sheet-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  height: 48px;
+  padding: 0 8px 0 16px;
+  box-sizing: border-box;
+}
+.md1-sheet-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.md1-sheet-title .md1-sheet-count {
+  margin-left: 8px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.md1-close-btn {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 2px;
+  background: transparent;
+  color: var(--primary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+.md1-close-btn:hover {
+  background-color: var(--primary-tint);
+}
+
+/* 目录列表 */
+.md1-toc-list {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 4px 0 12px;
+  border-top: 0;
+}
+.md1-toc-list::-webkit-scrollbar {
+  width: 6px;
+}
+.md1-toc-list::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.26);
+  border-radius: 2px;
+}
+
+.md1-toc-item {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  border: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+.md1-toc-item:last-child {
+  border-bottom: 0;
+}
+.md1-toc-item:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+.md1-toc-item .md1-toc-index {
+  flex: 0 0 22px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+.md1-toc-item .md1-toc-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* 当前所在诗：主色浅底 + 左侧 3px 主色标记（MD1 选中态，不用胶囊） */
+.md1-toc-item[aria-current="true"] {
+  background-color: var(--primary-tint);
+  color: var(--primary-dark);
+  font-weight: 500;
+}
+.md1-toc-item[aria-current="true"]::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: var(--primary);
+}
+.md1-toc-item[aria-current="true"] .md1-toc-index {
+  color: var(--primary);
+}
+
+/* 键盘焦点：MD1 2px 描边，不用发光 */
+.md1-toc-item:focus-visible,
+.md1-toc-trigger:focus-visible,
+.md1-close-btn:focus-visible,
+.md1-bar-back:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: -4px;
+}
+.md1-toc-item:focus-visible,
+.md1-close-btn:focus-visible {
+  outline-color: var(--primary);
+}
+
+/* 触感反馈：径向扩散水波（2014 Material 的 radial ripple） */
+.md1-ripple {
+  position: absolute;
+  border-radius: 50%;
+  background-color: currentColor;
+  opacity: 0.18;
+  transform: scale(0);
+  pointer-events: none;
+  animation: md1-ripple-in 420ms var(--curve-standard) forwards;
+}
+@keyframes md1-ripple-in {
+  to {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+/* 打开抽屉时锁定页面滚动（不改写布局，避免跳动） */
+html.md1-sheet-open,
+html.md1-sheet-open body {
+  overflow: hidden;
+}
+
+/* 抽屉打开时把站内悬浮「回到顶部」压到遮罩下，避免抢层级 */
+html.md1-sheet-open .fab {
+  visibility: hidden;
+}
+
+/* ---------- 竖屏手机：站内原顶栏让位给 MD1 App Bar ---------- */
+@media (max-width: 560px) {
+  html.md1-js body > .site-head {
+    position: static;
+  }
+  /* JS 可用时，整页内联目录由底部抽屉取代；无 JS 则保持原样，保证可用性 */
+  html.md1-js .poems-toc {
+    display: none;
+  }
+  .md1-sticky-inner {
+    padding: 0 4px 0 2px;
+  }
+}
+
+/* 抽屉在窄屏铺满整宽 */
+@media (max-width: 560px) {
+  .md1-bottom-sheet {
+    max-width: none;
+  }
+}
+
+/* ---------- 暗色：纸片换深灰面，阴影加深以维持层级差 ---------- */
+@media (prefers-color-scheme: dark) {
+
+  /* 深色纸面下维持层级与选中态对比度 */
+  .md1-bottom-sheet{
+    box-shadow:0 -6px 20px rgba(0,0,0,.46), 0 -1px 3px rgba(0,0,0,.38);
+  }
+  .md1-toc-item[aria-current="true"]{
+    background-color:rgba(121,134,203,.18);
+    color:var(--primary-light);
+  }
+  .md1-toc-item[aria-current="true"] .md1-toc-index{
+    color:var(--primary-light);
+  }
+  .md1-toc-item[aria-current="true"]::before{
+    background-color:var(--primary-light);
+  }
+  .md1-sticky-bar{
+    box-shadow:0 4px 6px rgba(0,0,0,.42), 0 1px 3px rgba(0,0,0,.38);
+  }
+  .md1-sheet-handle {
+    background-color: rgba(255, 255, 255, 0.3);
+  }
+  .md1-toc-item {
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+  }
+  .md1-toc-item:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+  }
+  .md1-toc-list::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.28);
+  }
+}
+
+/* ---------- 降级：尊重系统「减弱动态效果」 ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .md1-sticky-bar,
+  .md1-bottom-sheet,
+  .md1-backdrop,
+  .md1-progress-fill {
+    transition-duration: 0ms !important;
+  }
+  .md1-ripple {
+    animation: none;
+    display: none;
+  }
+}
