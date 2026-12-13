@@ -499,7 +499,7 @@ code{
   margin:0 0 22px;
   padding-left:14px;
   border-left:3px solid var(--primary-light);
-  color:var(--text-secondary);
+  color:var(--text-primary);
   white-space:pre-line;
 }
 
@@ -656,10 +656,10 @@ code{
   margin:0 0 14px;
   padding-left:16px;
   border-left:3px solid var(--primary-light);
-  color:var(--text-secondary);
+  color:var(--text-primary);
   white-space:pre-line;
-  line-height:1.95;
-  font-size:15.5px;
+  line-height:1.75;
+  font-size:17px;
 }
 .poem-note{
   border-top:1px solid var(--divider);
@@ -675,7 +675,7 @@ code{
   letter-spacing:.12em;
   color:var(--primary);
   list-style:none;
-  padding:4px 0;
+  padding:11px 0;min-height:44px;
 }
 .poem-note summary::-webkit-details-marker{display:none;}
 .poem-note summary::after{content:" \25BE";}
@@ -743,7 +743,8 @@ code{
 }
 .toc-item a{
   display:block;
-  padding:9px 16px;
+  padding:12px 16px;
+  min-height:44px;
   border-left:3px solid transparent;
   font-size:13.5px;
   line-height:1.5;
@@ -798,5 +799,5 @@ code{
 
 @media (max-width:520px){
   .poem-block{padding:16px;}
-  .poem-block .poem{font-size:15px;line-height:1.9;}
+  .poem-block .poem{font-size:17px;line-height:1.75;}
 }
