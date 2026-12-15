@@ -3,14 +3,48 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="您访问的页面不存在或已被移动。可以返回 3310zx 个人站首页，或前往 MBTI 认知功能测试、玄学小工具包、诗词合集等入口继续浏览。若是从旧链接点进来，建议从首页重新进入对应站点。">
+<meta name="description" content="您访问的地址不存在或已更换。可以回到 3310zx 个人站首页，或直接进入 MBTI 认知功能测试、高需求朋友测试、最适合生活的国家测试、玄学小工具包与诗词合集。">
 <title>页面未找到（404）· 3310zx 个人站</title>
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, follow">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#3f51b5" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='2' fill='%233f51b5'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ffffff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/site.css?v=md1r7">
+<style>
+/* 404 Hero：文案 + 吉祥物小M（仅本页局部样式，不改共享 site.css） */
+.hero-banner-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+}
+.hero-copy{min-width:0;}
+.xiaom-404{
+  flex-shrink:0;
+  opacity:0.96;
+  display:block;
+  animation:xiaomFloat 5.2s ease-in-out infinite;
+  transform-origin:50% 90%;
+}
+@keyframes xiaomFloat{
+  0%,100%{transform:translateY(0) rotate(0deg);}
+  50%{transform:translateY(-5px) rotate(-1.2deg);}
+}
+@media (max-width:600px){
+  .hero-banner-inner{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+  .xiaom-404{
+    width:68px;
+    height:68px;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  .xiaom-404{animation:none;}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
@@ -28,19 +62,176 @@
 
 <main id="main" tabindex="-1">
   <section class="hero wrap">
-    <p class="hero-eyebrow">404</p>
-    <h1>页面未找到</h1>
-    <p class="lede">这个地址下没有内容，下面是可以去的地方。</p>
+    <div class="hero-banner-inner">
+      <div class="hero-copy">
+        <p class="hero-eyebrow">404 · 页面未找到</p>
+        <h1>这个地址下没有内容</h1>
+        <p class="lede">链接可能写错了、页面挪过位置，或者旧地址已经失效。下方入口都能正常打开，挑一个继续就行。</p>
+        <p class="hero-actions">
+          <a class="btn btn-raised" href="/">回首页<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg></a>
+          <a class="btn btn-flat" href="#go-title">看看有哪些</a>
+        </p>
+      </div>
+      <div class="hero-xiaom">
+        <!-- 小M（404 困惑找路版 · 内联 SVG） -->
+        <svg
+          class="xiaom-404"
+          width="84"
+          height="84"
+          viewBox="0 0 120 120"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-label="困惑中的吉祥物小M"
+        >
+          <!-- 左侧蓝绿彩色装饰线 -->
+          <g stroke-linecap="round" stroke-width="3.5">
+            <line x1="18" y1="30" x2="27" y2="36" stroke="#8AB4F8" />
+            <line x1="14" y1="42" x2="25" y2="44" stroke="#34A853" />
+            <line x1="19" y1="54" x2="28" y2="51" stroke="#FBBC05" />
+          </g>
+          <!-- 右上角问号与红蓝小短线 -->
+          <g stroke-linecap="round" stroke-width="3.5">
+            <line x1="94" y1="22" x2="101" y2="16" stroke="#EA4335" />
+            <line x1="101" y1="29" x2="110" y2="27" stroke="#8AB4F8" />
+          </g>
+          <text
+            x="92"
+            y="44"
+            fill="#FFFFFF"
+            font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+            font-size="20"
+            font-weight="700"
+          >?</text>
+          <!-- 轻盈的小脚 -->
+          <path
+            d="M44 90 C42 97, 36 100, 34 102 C33 103, 35 105, 41 105 C46 105, 49 101, 50 92 Z"
+            fill="#ECEFF1"
+          />
+          <path
+            d="M72 90 C74 97, 80 100, 82 102 C83 103, 81 105, 75 105 C70 105, 67 101, 66 92 Z"
+            fill="#ECEFF1"
+          />
+          <!-- 圆润的手臂 -->
+          <path
+            d="M32 67 C24 67, 21 61, 24 57 C26 54, 30 56, 30 60 C30 62, 32 63, 35 63 Z"
+            fill="#F5F7FA"
+          />
+          <path
+            d="M84 67 C92 67, 95 61, 92 57 C90 54, 86 56, 86 60 C86 62, 84 63, 81 63 Z"
+            fill="#F5F7FA"
+          />
+          <!-- M 形主体（柔和微立体渐变） -->
+          <defs>
+            <linearGradient id="xiaomBodyGrad" x1="30" y1="30" x2="88" y2="94" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="75%" stop-color="#F7F8FA" />
+              <stop offset="100%" stop-color="#E6E9EF" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M31 86 V45 C31 35, 44 33, 50 42 L58 54 L66 42 C72 33, 85 35, 85 45 V86 C85 91, 80 94, 74 94 H42 C36 94, 31 91, 31 86 Z"
+            fill="url(#xiaomBodyGrad)"
+          />
+          <!-- 简洁的小黑眼睛 -->
+          <ellipse cx="48" cy="64" rx="3.2" ry="5.2" fill="#263238" />
+          <ellipse cx="68" cy="64" rx="3.2" ry="5.2" fill="#263238" />
+          <!-- 极细微高光 -->
+          <circle cx="49" cy="61.5" r="1.1" fill="#FFFFFF" opacity="0.85" />
+          <circle cx="69" cy="61.5" r="1.1" fill="#FFFFFF" opacity="0.85" />
+        </svg>
+      </div>
+    </div>
   </section>
 
   <section class="wrap section" aria-labelledby="go-title">
-    <h2 id="go-title" class="section-title">可以去的地方</h2>
+    <h2 id="go-title" class="section-title">可以去的入口</h2>
+    <div class="card-grid">
+
+      <a class="card" href="/mbti-test/">
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+          <span class="card-label">人格 · 测试</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">MBTI 认知功能测试</h3>
+          <p class="card-text">基于认知功能栈（Ni/Ne/Si/Se/Ti/Te/Fi/Fe）的 32 题程度评分测试，出 16 型结果与类型解析。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">32 题 · 即时出结果</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
+      </a>
+
+      <a class="card" href="/mbti-test/high-need-test/">
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+          <span class="card-label">自我觉察 · 测试</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">你是高需求朋友吗</h3>
+          <p class="card-text">两阶段共 50 题，先筛查友谊中的高需求倾向，再细分类型。结果仅供参考。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">50 题 · 两阶段</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
+      </a>
+
+      <a class="card" href="/mbti-test/country/">
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm6.93 6h-2.95c-.32-1.25-.78-2.45-1.38-3.56 1.84.63 3.37 1.91 4.33 3.56zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14C4.1 13.36 4 12.69 4 12s.1-1.36.26-2h3.38c-.08.66-.14 1.32-.14 2 0 .68.06 1.34.14 2H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56-1.84-.63-3.37-1.91-4.33-3.56zm2.95-8H5.08c.96-1.66 2.49-2.93 4.33-3.56C8.81 5.55 8.35 6.75 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66c-.09-.66-.14-1.32-.14-2 0-.68.06-1.34.14-2h4.68c.09.66.14 1.32.14 2 0 .68-.06 1.34-.14 2zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95c-.96 1.65-2.49 2.93-4.33 3.56zM16.36 14c.08-.66.14-1.32.14-2 0-.68-.06-1.34-.14-2h3.38c.16.64.26 1.31.26 2s-.1 1.36-.26 2h-3.38z"/></svg>
+          <span class="card-label">生活地理 · 测试</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">最适合生活的国家</h3>
+          <p class="card-text">18 道题、6 个维度，从 55 个国家与地区的世界银行公开数据中，算出最契合的前 3 个国家。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">18 题 · 55 国公开数据</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
+      </a>
+
+      <a class="card" href="/xuanxue-toolkit/">
+        <span class="card-media">
+          <svg class="card-glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
+          <span class="card-label">工具 · 玄学</span>
+        </span>
+        <span class="card-body">
+          <h3 class="card-title">玄学小工具包</h3>
+          <p class="card-text">八字四柱排盘，支持真太阳时、晚子时双流派与历史夏令时扣减；另含六型掌型图鉴。计算全在本机完成。</p>
+        </span>
+        <span class="card-foot">
+          <span class="card-meta">本地计算 · 不上传数据</span>
+          <span class="card-go">进入<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </span>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="more-title">
+    <h2 id="more-title" class="section-title">其他页面</h2>
     <ul class="post-list">
-      <li class="post-item"><a href="/"><span class="post-title">首页 · 几个自己做的小测试与小工具</span></a></li>
-      <li class="post-item"><a href="/poems/"><span class="post-title">诗词合集 · 24 首（逐首附注解）</span></a></li>
-      <li class="post-item"><a href="/about.html"><span class="post-title">关于本站</span></a></li>
-      <li class="post-item"><a href="/mbti-test/"><span class="post-title">MBTI 认知功能测试</span></a></li>
-      <li class="post-item"><a href="/xuanxue-toolkit/"><span class="post-title">玄学小工具包</span></a></li>
+      <li class="post-item">
+        <a href="/poems/">
+          <span class="post-text">
+            <span class="post-title">诗词合集</span>
+            <span class="post-sub">24 首，逐首附注解</span>
+          </span>
+          <span class="post-chev" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </a>
+      </li>
+      <li class="post-item">
+        <a href="/about.html">
+          <span class="post-text">
+            <span class="post-title">关于本站</span>
+            <span class="post-sub">站点构成、数据来源与联系方式</span>
+          </span>
+          <span class="post-chev" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M10 6L8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg></span>
+        </a>
+      </li>
     </ul>
   </section>
 </main>
